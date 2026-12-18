@@ -1,0 +1,265 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>국회와 입법 과정 교육</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600;800&display=swap">
+<style>
+html,body{margin:0;background:#1a1d24}
+*{margin:0}
+.wrap{position:relative;margin:0 auto 14px;max-width:1200px}
+.scale{position:relative;width:100%;overflow:hidden;border-radius:6px}
+.scale>section{width:1920px;height:1080px;transform-origin:0 0;position:absolute;left:0;top:0;word-break:keep-all;overflow-wrap:break-word}
+.no{position:absolute;right:8px;bottom:6px;font:12px sans-serif;color:#9aa3b5;background:#0008;padding:2px 6px;border-radius:4px}
+table{border-collapse:separate;border-spacing:0}
+th,td{padding:.35em .6em;text-align:left;border-bottom:2px solid #0002;vertical-align:top}
+section{padding:128px;box-sizing:border-box;background:#F7F8FB;color:#0B1F4B;font-family:'Noto Sans KR',Arial,sans-serif;display:flex;flex-direction:column;gap:40px}
+section.dk{background:#0B1F4B;color:#F7F8FB;justify-content:center}
+.ey{font-size:28px;font-weight:600;color:#E0115F;margin:0}
+.dk .ey{color:#FF7AA8}
+h1{font-size:120px;font-weight:800;line-height:1.1;margin:0}
+h2{font-size:56px;font-weight:800;line-height:1.2;margin:0}
+h3{font-size:34px;font-weight:800;line-height:1.25;margin:0}
+.hd{display:flex;flex-direction:column;gap:14px}
+.lead{font-size:30px;line-height:1.5;color:#4A5568;margin:0}
+.dk .lead{color:#BFC9E3;font-size:40px}
+.cv{display:flex;flex-direction:column;gap:28px}
+.cvfoot{position:absolute;left:128px;bottom:128px;width:1664px}
+.sm{font-size:24px;color:#5A6478;margin:0}
+.dk .sm{color:#BFC9E3}
+.t{font-size:26px;color:#4A5568;margin:0;line-height:1.45}
+.body{font-size:30px;line-height:1.6;color:#2D3748;margin:0}
+.mute{color:#5A6478;font-weight:400;font-size:28px}
+.quote{font-size:44px;font-weight:800;margin:0;padding-left:32px;border-left:8px solid #E0115F;line-height:1.3}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:32px}
+.grid4{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:28px}
+.tight{gap:40px;align-items:start}
+.card{background:#FDFDFE;border:2px solid #D9DEEA;border-radius:20px;padding:36px;box-sizing:border-box;display:flex;flex-direction:column;gap:14px}
+.card p{font-size:28px;line-height:1.5;color:#4A5568;margin:0}
+.card.acc2{border-color:#E0115F}
+.card.ins h3{color:#E0115F}
+.card.ins p{font-size:26px;color:#0B1F4B}
+.card .num{font-size:80px;font-weight:800;line-height:1.05;color:#0B1F4B}
+.card .big2{font-size:30px;font-weight:800;color:#0B1F4B;line-height:1.4}
+.col{display:flex;flex-direction:column;gap:24px}
+.ag{display:grid;grid-template-columns:1fr 1fr;gap:28px 64px}
+.agi{display:flex;gap:28px;align-items:flex-start;border-top:2px solid #D9DEEA;padding-top:24px}
+.agn{font-size:56px;font-weight:800;color:#E0115F;margin:0;line-height:1;width:56px}
+.agi h3{margin-bottom:6px}
+.seatrow{display:flex;gap:64px;align-items:flex-end}
+.hemi{position:relative;width:900px;height:470px;flex:none}
+.hn{position:absolute;left:300px;top:330px;width:300px;text-align:center;font-size:80px;font-weight:800;margin:0}
+.hs{position:absolute;left:250px;top:430px;width:400px;text-align:center;font-size:24px;color:#5A6478;margin:0}
+.plist{display:flex;flex-direction:column;gap:14px;flex:1}
+.pi{display:flex;align-items:center;gap:18px;border-bottom:2px solid #E3E7F0;padding-bottom:10px}
+.pi p{font-size:30px;margin:0;flex:1}
+.pi .pn{flex:none;font-weight:800}
+.sw{width:26px;height:26px;border-radius:13px;display:block;flex:none}
+.org{display:flex;flex-direction:column;gap:14px}
+.orow{display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px}
+.ob{background:#FDFDFE;border:2px solid #D9DEEA;border-radius:16px;padding:22px 28px;box-sizing:border-box}
+.ob h3{font-size:30px}
+.ob p{font-size:24px;color:#4A5568;margin:6px 0 0}
+.ob.dkb{background:#0B1F4B;border-color:#0B1F4B}
+.ob.dkb h3{color:#F7F8FB}
+.ob.dkb p{color:#BFC9E3}
+.ob.acb{border-color:#E0115F;border-width:3px}
+.ob.wide{grid-column:1 / 4}
+.ob.wide p{margin:0}
+.oarr{font-size:24px;color:#5A6478;margin:0;text-align:center}
+.cmg{display:grid;grid-template-columns:1fr 1fr 1fr 1fr 1fr 1fr;gap:16px}
+.cmc{background:#FDFDFE;border:2px solid #D9DEEA;border-radius:16px;padding:18px 24px;box-sizing:border-box;display:flex;flex-direction:column;gap:6px}
+.cmc.spc{border-color:#E0115F}
+.cms{font-size:36px;font-weight:800;margin:0}
+.cmw{font-size:26px;margin:0}
+.cmn{font-size:24px;color:#5A6478;margin:0}
+.bars{display:flex;flex-direction:column;gap:12px}
+.bars2{display:grid;grid-template-columns:1fr 1fr;gap:14px 80px}
+.br{display:grid;grid-template-columns:160px 1fr 150px;gap:24px;align-items:center}
+.br.wide{grid-template-columns:360px 1fr 300px}
+.br p{font-size:24px;margin:0}
+.br .bv{text-align:right;font-weight:600}
+.bt{height:24px}
+.bb{height:24px;background:#0B1F4B;border-radius:4px}
+.bb.ba{background:#E0115F}
+.result .bt,.result .bb{height:40px}
+.mt{width:100%;font-size:24px;color:#0B1F4B}
+.ct{width:100%;font-size:28px;color:#0B1F4B}
+.steps{display:grid;grid-template-columns:1fr 1fr 1fr 1fr 1fr 1fr 1fr;gap:20px}
+.st{border-top:6px solid #0B1F4B;padding-top:24px;display:flex;flex-direction:column;gap:12px}
+.st.key{border-top-color:#E0115F}
+.st h3{font-size:32px}
+.st p{font-size:26px;line-height:1.45;color:#4A5568;margin:0}
+.st .sn,.gs .sn{font-size:56px;font-weight:800;color:#0B1F4B;margin:0;line-height:1}
+.st.key .sn,.gs.key .sn{color:#E0115F}
+.call{font-size:32px;margin:0;padding:28px 36px;background:#E8ECF5;border-radius:16px;line-height:1.5}
+.flow{display:flex;align-items:stretch;gap:12px}
+.fb{flex:1;background:#FDFDFE;border:2px solid #D9DEEA;border-radius:16px;padding:24px;box-sizing:border-box}
+.fb.key{border-color:#E0115F;border-width:3px}
+.fb h3{font-size:30px}
+.fb p{font-size:24px;color:#4A5568;margin:8px 0 0;line-height:1.4}
+.fa{font-size:36px;color:#9AA3B5;margin:0;align-self:center}
+.g2r{grid-template-rows:auto auto}
+.gsteps{display:grid;grid-template-columns:1fr 1fr 1fr 1fr 1fr;gap:28px 24px}
+.gs{border-top:6px solid #0B1F4B;padding-top:18px;display:flex;flex-direction:column;gap:8px}
+.gs.key{border-top-color:#E0115F}
+.gs.last{border-top-color:#9AA3B5}
+.gs h3{font-size:30px}
+.gs p{font-size:24px;line-height:1.4;color:#4A5568;margin:0}
+.gs .sn{font-size:44px}
+.stack{display:flex;height:96px;border-radius:12px;overflow:hidden}
+.pls{display:grid;grid-template-columns:1fr 1fr 1fr;gap:32px}
+.pl{display:flex;gap:20px;align-items:flex-start}
+.pl .sw{margin-top:22px}
+.num2{font-size:72px;font-weight:800;margin:0;line-height:1.1}
+.ol{font-size:28px;line-height:1.5;color:#2D3748;margin:0;padding-left:40px;display:flex;flex-direction:column;gap:12px}
+.live{position:absolute;left:128px;top:300px;width:1664px;height:660px;box-sizing:border-box;background:#FDFDFE;border:2px solid #D9DEEA;border-radius:20px;padding:56px;display:flex;flex-direction:column;gap:20px}
+.live p{font-size:30px;color:#4A5568;margin:0;line-height:1.5}
+.h2b{font-size:72px;color:#F7F8FB}
+.sumg{display:grid;grid-template-columns:1fr 1fr 1fr;gap:48px;margin-top:24px}
+.sn2{font-size:96px;font-weight:800;color:#FF7AA8;margin:0;line-height:1}
+.st2{font-size:36px;line-height:1.45;color:#F7F8FB;margin:16px 0 0}
+.fill{flex:1}
+.r1{grid-template-rows:1fr}
+.r2{grid-template-rows:1fr 1fr}
+.r3{grid-template-rows:1fr 1fr 1fr}
+.big .card p{font-size:32px}
+.big .card h3{font-size:40px}
+.card .num{font-size:96px}
+.ag{grid-template-rows:1fr 1fr 1fr}
+.agi h3{font-size:40px}
+.agi .t{font-size:30px}
+.org .orow{flex:1}
+.ob{padding:32px 36px;display:flex;flex-direction:column;justify-content:center}
+.ob h3{font-size:38px}
+.ob p{font-size:28px}
+.oarr{font-size:28px}
+.card.ins h3{font-size:40px}
+.card.ins p{font-size:28px;line-height:1.45}
+.steps .st h3{font-size:38px}
+.steps .st p{font-size:30px}
+.steps .st .sn{font-size:72px}
+.fb h3{font-size:32px}
+.fb p{font-size:26px}
+.rb{justify-content:space-around}
+.rb .br p{font-size:30px}
+.rb .bt,.rb .bb{height:48px}
+.gsteps{grid-template-rows:1fr 1fr}
+.gsteps .gs h3{font-size:36px}
+.gsteps .gs p{font-size:28px}
+.gsteps .gs .sn{font-size:56px}
+.ct{font-size:30px}
+.ct td,.ct th{padding:12px 18px}
+.stack{height:180px}
+.num2{font-size:104px}
+.pls .t{font-size:32px}
+.ol{font-size:32px;gap:24px}
+.voice .card h3{font-size:40px}
+.mt{font-size:26px}
+.cms{font-size:40px}
+.cmw{font-size:28px}
+.cmn{font-size:24px}
+.subt .mt{font-size:24px}
+
+</style></head><body>
+<div style="padding:16px 12px 10px;color:#fff;font-family:'Noto Sans KR',sans-serif"><p style="font-size:18px;font-weight:800">국회와 입법 과정 교육</p><p style="font-size:13px;color:#BFC9E3;margin-top:4px">아래로 넘기며 보세요 · 가로로 돌리면 크게 보입니다</p></div>
+<div class="wrap"><div class="scale"><section id="cover" class="dk" lang="ko" data-transition="fade">
+<div class="cv">
+<p class="ey">국회 입법 교육 · 2026년 12월</p>
+<h1>국회와 입법 과정</h1>
+<p class="lead">국회 구성부터 의원입법·정부입법 절차까지</p>
+</div>
+<div class="cvfoot"><p class="sm">자료: 국회 열린국회정보 Open API, 17개 상임위원회 홈페이지 (2026.12.18. 수집)</p></div>
+
+</section>
+</div><p class="no">1 / 23</p></div><div class="wrap"><div class="scale"><section id="agenda" lang="ko" data-transition="fade">
+<div class="hd"><p class="ey">오늘의 순서</p><h2>여섯 단계로 국회와 입법을 살펴봅니다</h2></div><div class="ag fill"><div class="agi"><p class="agn">1</p><div><h3>국회란 무엇인가</h3><p class="t">입법기관의 역할과 22대 국회의 의석</p></div></div><div class="agi"><p class="agn">2</p><div><h3>국회 구성</h3><p class="t">본회의·상임위 17개·예결특위</p></div></div><div class="agi"><p class="agn">3</p><div><h3>소관기관과 소관 법률</h3><p class="t">위원회마다 맡는 부처와 법률</p></div></div><div class="agi"><p class="agn">4</p><div><h3>소위원회</h3><p class="t">법안이 실제로 심사되는 곳, 1소위·2소위</p></div></div><div class="agi"><p class="agn">5</p><div><h3>국회 입법 과정</h3><p class="t">의원 발의에서 공포·시행까지</p></div></div><div class="agi"><p class="agn">6</p><div><h3>정부입법과 비교</h3><p class="t">입법예고부터 국회 제출까지, 두 경로 비교</p></div></div></div>
+
+</section>
+</div><p class="no">2 / 23</p></div><div class="wrap"><div class="scale"><section id="role" lang="ko" data-transition="fade">
+<div class="hd"><p class="ey">1. 국회란 무엇인가</p><h2>법을 만들고, 나라 살림을 정하고, 정부를 감시합니다</h2></div><p class="quote">“입법권은 국회에 속한다.” <span class="mute">— 헌법 제40조</span></p><div class="grid3 fill r1 big"><div class="card"><h3>입법</h3><p>법률을 새로 만들고, 고치고, 없앱니다. 헌법 개정안도 국회 의결을 거칩니다.</p></div><div class="card"><h3>재정</h3><p>정부 예산안을 심의·확정하고 결산을 심사합니다. 세금도 법률로 정합니다.</p></div><div class="card"><h3>국정 통제</h3><p>국정감사·국정조사, 인사청문과 임명 동의, 탄핵소추로 정부를 감시합니다.</p></div></div>
+
+</section>
+</div><p class="no">3 / 23</p></div><div class="wrap"><div class="scale"><section id="seats" lang="ko" data-transition="fade">
+<div class="hd"><p class="ey">1. 국회란 무엇인가</p><h2>22대 국회는 299명, 두 교섭단체가 이끕니다</h2></div><div class="seatrow"><div class="hemi"><svg width="900" height="470" viewBox="0 0 900 470" aria-label="제22대 국회 정당별 의석 반원 그래프: 더불어민주당 161석, 국민의힘 109석 등 299석, 공석 1석" style="position:absolute;left:0;top:0"><circle cx="260.0" cy="455.0" r="10" fill="#8B1E3F"/><circle cx="232.2" cy="455.0" r="10" fill="#8B1E3F"/><circle cx="204.4" cy="455.0" r="10" fill="#8B1E3F"/><circle cx="176.7" cy="455.0" r="10" fill="#8B1E3F"/><circle cx="148.9" cy="455.0" r="10" fill="#10B3A3"/><circle cx="121.1" cy="455.0" r="10" fill="#F2B705"/><circle cx="93.3" cy="455.0" r="10" fill="#2AA7DF"/><circle cx="65.6" cy="455.0" r="10" fill="#2AA7DF"/><circle cx="37.8" cy="455.0" r="10" fill="#2AA7DF"/><circle cx="10.0" cy="455.0" r="10" fill="#2AA7DF"/><circle cx="11.3" cy="421.3" r="10" fill="#2AA7DF"/><circle cx="39.2" cy="421.0" r="10" fill="#2AA7DF"/><circle cx="67.0" cy="421.5" r="10" fill="#2AA7DF"/><circle cx="94.9" cy="421.1" r="10" fill="#2AA7DF"/><circle cx="122.9" cy="420.6" r="10" fill="#2AA7DF"/><circle cx="150.8" cy="421.3" r="10" fill="#2AA7DF"/><circle cx="178.8" cy="420.7" r="10" fill="#2AA7DF"/><circle cx="206.9" cy="420.1" r="10" fill="#2AA7DF"/><circle cx="15.2" cy="387.8" r="10" fill="#1F4FD1"/><circle cx="234.9" cy="420.9" r="10" fill="#1F4FD1"/><circle cx="43.4" cy="387.2" r="10" fill="#1F4FD1"/><circle cx="71.4" cy="388.2" r="10" fill="#1F4FD1"/><circle cx="263.2" cy="420.1" r="10" fill="#1F4FD1"/><circle cx="99.8" cy="387.5" r="10" fill="#1F4FD1"/><circle cx="128.3" cy="386.6" r="10" fill="#1F4FD1"/><circle cx="156.4" cy="388.0" r="10" fill="#1F4FD1"/><circle cx="21.6" cy="354.7" r="10" fill="#1F4FD1"/><circle cx="50.4" cy="353.8" r="10" fill="#1F4FD1"/><circle cx="185.3" cy="387.0" r="10" fill="#1F4FD1"/><circle cx="78.7" cy="355.5" r="10" fill="#1F4FD1"/><circle cx="214.4" cy="385.8" r="10" fill="#1F4FD1"/><circle cx="107.8" cy="354.5" r="10" fill="#1F4FD1"/><circle cx="30.5" cy="322.2" r="10" fill="#1F4FD1"/><circle cx="242.9" cy="387.7" r="10" fill="#1F4FD1"/><circle cx="137.2" cy="353.4" r="10" fill="#1F4FD1"/><circle cx="60.1" cy="321.2" r="10" fill="#1F4FD1"/><circle cx="165.8" cy="355.5" r="10" fill="#1F4FD1"/><circle cx="88.7" cy="323.5" r="10" fill="#1F4FD1"/><circle cx="272.8" cy="386.4" r="10" fill="#1F4FD1"/><circle cx="195.9" cy="354.4" r="10" fill="#1F4FD1"/><circle cx="118.9" cy="322.4" r="10" fill="#1F4FD1"/><circle cx="41.9" cy="290.5" r="10" fill="#1F4FD1"/><circle cx="72.5" cy="289.4" r="10" fill="#1F4FD1"/><circle cx="149.5" cy="321.2" r="10" fill="#1F4FD1"/><circle cx="226.6" cy="353.0" r="10" fill="#1F4FD1"/><circle cx="101.6" cy="292.5" r="10" fill="#1F4FD1"/><circle cx="178.7" cy="324.4" r="10" fill="#1F4FD1"/><circle cx="55.7" cy="259.8" r="10" fill="#1F4FD1"/><circle cx="256.0" cy="356.1" r="10" fill="#1F4FD1"/><circle cx="133.0" cy="291.6" r="10" fill="#1F4FD1"/><circle cx="87.5" cy="258.8" r="10" fill="#1F4FD1"/><circle cx="210.5" cy="323.3" r="10" fill="#1F4FD1"/><circle cx="165.2" cy="290.6" r="10" fill="#1F4FD1"/><circle cx="117.1" cy="262.8" r="10" fill="#1F4FD1"/><circle cx="71.8" cy="230.2" r="10" fill="#1F4FD1"/><circle cx="288.5" cy="355.0" r="10" fill="#1F4FD1"/><circle cx="195.0" cy="294.8" r="10" fill="#1F4FD1"/><circle cx="243.4" cy="322.2" r="10" fill="#1F4FD1"/><circle cx="150.0" cy="262.2" r="10" fill="#1F4FD1"/><circle cx="104.9" cy="229.5" r="10" fill="#1F4FD1"/><circle cx="135.1" cy="234.5" r="10" fill="#1F4FD1"/><circle cx="90.1" cy="201.9" r="10" fill="#1F4FD1"/><circle cx="273.8" cy="327.0" r="10" fill="#1F4FD1"/><circle cx="228.9" cy="294.3" r="10" fill="#1F4FD1"/><circle cx="183.9" cy="261.7" r="10" fill="#1F4FD1"/><circle cx="124.7" cy="201.8" r="10" fill="#1F4FD1"/><circle cx="169.6" cy="234.5" r="10" fill="#1F4FD1"/><circle cx="214.6" cy="267.3" r="10" fill="#1F4FD1"/><circle cx="110.5" cy="175.1" r="10" fill="#1F4FD1"/><circle cx="155.5" cy="207.9" r="10" fill="#1F4FD1"/><circle cx="264.4" cy="294.2" r="10" fill="#1F4FD1"/><circle cx="205.6" cy="234.9" r="10" fill="#1F4FD1"/><circle cx="309.6" cy="327.0" r="10" fill="#1F4FD1"/><circle cx="146.7" cy="175.8" r="10" fill="#1F4FD1"/><circle cx="250.7" cy="267.9" r="10" fill="#1F4FD1"/><circle cx="191.9" cy="208.9" r="10" fill="#1F4FD1"/><circle cx="133.0" cy="149.9" r="10" fill="#1F4FD1"/><circle cx="296.0" cy="301.0" r="10" fill="#1F4FD1"/><circle cx="237.1" cy="242.1" r="10" fill="#1F4FD1"/><circle cx="178.2" cy="183.2" r="10" fill="#1F4FD1"/><circle cx="170.8" cy="151.7" r="10" fill="#1F4FD1"/><circle cx="229.9" cy="210.6" r="10" fill="#1F4FD1"/><circle cx="157.3" cy="126.5" r="10" fill="#1F4FD1"/><circle cx="289.2" cy="269.4" r="10" fill="#1F4FD1"/><circle cx="216.4" cy="185.4" r="10" fill="#1F4FD1"/><circle cx="202.9" cy="160.5" r="10" fill="#1F4FD1"/><circle cx="275.8" cy="244.4" r="10" fill="#1F4FD1"/><circle cx="262.3" cy="219.6" r="10" fill="#1F4FD1"/><circle cx="196.8" cy="129.7" r="10" fill="#1F4FD1"/><circle cx="183.3" cy="105.1" r="10" fill="#1F4FD1"/><circle cx="335.5" cy="303.4" r="10" fill="#1F4FD1"/><circle cx="322.0" cy="278.8" r="10" fill="#1F4FD1"/><circle cx="256.7" cy="188.9" r="10" fill="#1F4FD1"/><circle cx="243.1" cy="164.5" r="10" fill="#1F4FD1"/><circle cx="229.5" cy="140.1" r="10" fill="#1F4FD1"/><circle cx="224.5" cy="109.9" r="10" fill="#1F4FD1"/><circle cx="210.8" cy="85.7" r="10" fill="#1F4FD1"/><circle cx="317.2" cy="248.4" r="10" fill="#1F4FD1"/><circle cx="303.5" cy="224.2" r="10" fill="#1F4FD1"/><circle cx="289.8" cy="200.0" r="10" fill="#1F4FD1"/><circle cx="285.6" cy="170.2" r="10" fill="#1F4FD1"/><circle cx="271.7" cy="146.1" r="10" fill="#1F4FD1"/><circle cx="257.8" cy="122.1" r="10" fill="#1F4FD1"/><circle cx="239.8" cy="68.5" r="10" fill="#1F4FD1"/><circle cx="253.8" cy="92.5" r="10" fill="#1F4FD1"/><circle cx="351.1" cy="261.0" r="10" fill="#1F4FD1"/><circle cx="365.3" cy="284.9" r="10" fill="#1F4FD1"/><circle cx="319.4" cy="183.7" r="10" fill="#1F4FD1"/><circle cx="333.6" cy="207.7" r="10" fill="#1F4FD1"/><circle cx="287.5" cy="106.6" r="10" fill="#1F4FD1"/><circle cx="348.0" cy="231.6" r="10" fill="#1F4FD1"/><circle cx="301.8" cy="130.6" r="10" fill="#1F4FD1"/><circle cx="270.0" cy="53.5" r="10" fill="#1F4FD1"/><circle cx="316.2" cy="154.5" r="10" fill="#1F4FD1"/><circle cx="284.4" cy="77.5" r="10" fill="#1F4FD1"/><circle cx="318.5" cy="93.7" r="10" fill="#1F4FD1"/><circle cx="301.3" cy="40.9" r="10" fill="#1F4FD1"/><circle cx="350.5" cy="170.8" r="10" fill="#1F4FD1"/><circle cx="333.3" cy="117.9" r="10" fill="#1F4FD1"/><circle cx="316.2" cy="65.1" r="10" fill="#1F4FD1"/><circle cx="382.7" cy="247.9" r="10" fill="#1F4FD1"/><circle cx="365.5" cy="195.0" r="10" fill="#1F4FD1"/><circle cx="348.4" cy="142.2" r="10" fill="#1F4FD1"/><circle cx="380.8" cy="219.4" r="10" fill="#1F4FD1"/><circle cx="398.0" cy="272.3" r="10" fill="#1F4FD1"/><circle cx="333.4" cy="30.7" r="10" fill="#1F4FD1"/><circle cx="350.5" cy="83.7" r="10" fill="#1F4FD1"/><circle cx="348.8" cy="55.4" r="10" fill="#1F4FD1"/><circle cx="365.9" cy="108.4" r="10" fill="#1F4FD1"/><circle cx="383.0" cy="161.4" r="10" fill="#1F4FD1"/><circle cx="381.6" cy="133.3" r="10" fill="#1F4FD1"/><circle cx="366.2" cy="23.0" r="10" fill="#1F4FD1"/><circle cx="398.8" cy="186.5" r="10" fill="#1F4FD1"/><circle cx="383.2" cy="76.4" r="10" fill="#1F4FD1"/><circle cx="382.2" cy="48.4" r="10" fill="#1F4FD1"/><circle cx="415.9" cy="239.9" r="10" fill="#1F4FD1"/><circle cx="415.1" cy="211.9" r="10" fill="#1F4FD1"/><circle cx="399.2" cy="102.0" r="10" fill="#1F4FD1"/><circle cx="399.5" cy="17.9" r="10" fill="#1F4FD1"/><circle cx="416.3" cy="155.8" r="10" fill="#1F4FD1"/><circle cx="415.6" cy="127.9" r="10" fill="#1F4FD1"/><circle cx="432.5" cy="265.8" r="10" fill="#1F4FD1"/><circle cx="416.5" cy="72.0" r="10" fill="#1F4FD1"/><circle cx="416.0" cy="44.2" r="10" fill="#1F4FD1"/><circle cx="432.8" cy="182.2" r="10" fill="#1F4FD1"/><circle cx="433.0" cy="98.7" r="10" fill="#1F4FD1"/><circle cx="433.1" cy="15.3" r="10" fill="#1F4FD1"/><circle cx="450.0" cy="237.2" r="10" fill="#1F4FD1"/><circle cx="450.0" cy="209.4" r="10" fill="#1F4FD1"/><circle cx="450.0" cy="153.9" r="10" fill="#1F4FD1"/><circle cx="450.0" cy="126.1" r="10" fill="#1F4FD1"/><circle cx="450.0" cy="70.6" r="10" fill="#1F4FD1"/><circle cx="450.0" cy="42.8" r="10" fill="#1F4FD1"/><circle cx="466.9" cy="15.3" r="10" fill="#1F4FD1"/><circle cx="467.0" cy="98.7" r="10" fill="#1F4FD1"/><circle cx="467.2" cy="182.2" r="10" fill="#1F4FD1"/><circle cx="484.0" cy="44.2" r="10" fill="#1F4FD1"/><circle cx="483.5" cy="72.0" r="10" fill="#1F4FD1"/><circle cx="467.5" cy="265.8" r="10" fill="#1F4FD1"/><circle cx="484.4" cy="127.9" r="10" fill="#1F4FD1"/><circle cx="483.7" cy="155.8" r="10" fill="#1F4FD1"/><circle cx="500.5" cy="17.9" r="10" fill="#1F4FD1"/><circle cx="484.9" cy="211.9" r="10" fill="#1F4FD1"/><circle cx="500.8" cy="102.0" r="10" fill="#1F4FD1"/><circle cx="484.1" cy="239.9" r="10" fill="#1F4FD1"/><circle cx="517.8" cy="48.4" r="10" fill="#1F4FD1"/><circle cx="516.8" cy="76.4" r="10" fill="#1F4FD1"/><circle cx="501.2" cy="186.5" r="10" fill="#1F4FD1"/><circle cx="533.8" cy="23.0" r="10" fill="#1F4FD1"/><circle cx="518.4" cy="133.3" r="10" fill="#1F4FD1"/><circle cx="517.0" cy="161.4" r="10" fill="#1F4FD1"/><circle cx="534.1" cy="108.4" r="10" fill="#1F4FD1"/><circle cx="551.2" cy="55.4" r="10" fill="#1F4FD1"/><circle cx="549.5" cy="83.7" r="10" fill="#1F4FD1"/><circle cx="566.6" cy="30.7" r="10" fill="#1F4FD1"/><circle cx="502.0" cy="272.3" r="10" fill="#1F4FD1"/><circle cx="519.2" cy="219.4" r="10" fill="#1F4FD1"/><circle cx="517.3" cy="247.9" r="10" fill="#1F4FD1"/><circle cx="534.5" cy="195.0" r="10" fill="#1F4FD1"/><circle cx="551.6" cy="142.2" r="10" fill="#9AA3B5"/><circle cx="583.8" cy="65.1" r="10" fill="#9AA3B5"/><circle cx="566.7" cy="117.9" r="10" fill="#9AA3B5"/><circle cx="549.5" cy="170.8" r="10" fill="#9AA3B5"/><circle cx="598.7" cy="40.9" r="10" fill="#9AA3B5"/><circle cx="581.5" cy="93.7" r="10" fill="#9AA3B5"/><circle cx="615.6" cy="77.5" r="10" fill="#9AA3B5"/><circle cx="583.8" cy="154.5" r="10" fill="#9AA3B5"/><circle cx="630.0" cy="53.5" r="10" fill="#FF7A00"/><circle cx="552.0" cy="231.6" r="10" fill="#FF7A00"/><circle cx="598.2" cy="130.6" r="10" fill="#FF7A00"/><circle cx="612.5" cy="106.6" r="10" fill="#E61E2B"/><circle cx="566.4" cy="207.7" r="10" fill="#E61E2B"/><circle cx="580.6" cy="183.7" r="10" fill="#E61E2B"/><circle cx="534.7" cy="284.9" r="10" fill="#E61E2B"/><circle cx="548.9" cy="261.0" r="10" fill="#E61E2B"/><circle cx="646.2" cy="92.5" r="10" fill="#E61E2B"/><circle cx="660.2" cy="68.5" r="10" fill="#E61E2B"/><circle cx="614.4" cy="170.2" r="10" fill="#E61E2B"/><circle cx="628.3" cy="146.1" r="10" fill="#E61E2B"/><circle cx="642.2" cy="122.1" r="10" fill="#E61E2B"/><circle cx="610.2" cy="200.0" r="10" fill="#E61E2B"/><circle cx="596.5" cy="224.2" r="10" fill="#E61E2B"/><circle cx="582.8" cy="248.4" r="10" fill="#E61E2B"/><circle cx="689.2" cy="85.7" r="10" fill="#E61E2B"/><circle cx="675.5" cy="109.9" r="10" fill="#E61E2B"/><circle cx="670.5" cy="140.1" r="10" fill="#E61E2B"/><circle cx="656.9" cy="164.5" r="10" fill="#E61E2B"/><circle cx="578.0" cy="278.8" r="10" fill="#E61E2B"/><circle cx="643.3" cy="188.9" r="10" fill="#E61E2B"/><circle cx="564.5" cy="303.4" r="10" fill="#E61E2B"/><circle cx="716.7" cy="105.1" r="10" fill="#E61E2B"/><circle cx="703.2" cy="129.7" r="10" fill="#E61E2B"/><circle cx="637.7" cy="219.6" r="10" fill="#E61E2B"/><circle cx="624.2" cy="244.4" r="10" fill="#E61E2B"/><circle cx="697.1" cy="160.5" r="10" fill="#E61E2B"/><circle cx="610.8" cy="269.4" r="10" fill="#E61E2B"/><circle cx="683.6" cy="185.4" r="10" fill="#E61E2B"/><circle cx="742.7" cy="126.5" r="10" fill="#E61E2B"/><circle cx="670.1" cy="210.6" r="10" fill="#E61E2B"/><circle cx="729.2" cy="151.7" r="10" fill="#E61E2B"/><circle cx="604.0" cy="301.0" r="10" fill="#E61E2B"/><circle cx="662.9" cy="242.1" r="10" fill="#E61E2B"/><circle cx="721.8" cy="183.2" r="10" fill="#E61E2B"/><circle cx="767.0" cy="149.9" r="10" fill="#E61E2B"/><circle cx="708.1" cy="208.9" r="10" fill="#E61E2B"/><circle cx="649.3" cy="267.9" r="10" fill="#E61E2B"/><circle cx="753.3" cy="175.8" r="10" fill="#E61E2B"/><circle cx="590.4" cy="327.0" r="10" fill="#E61E2B"/><circle cx="694.4" cy="234.9" r="10" fill="#E61E2B"/><circle cx="635.6" cy="294.2" r="10" fill="#E61E2B"/><circle cx="744.5" cy="207.9" r="10" fill="#E61E2B"/><circle cx="789.5" cy="175.1" r="10" fill="#E61E2B"/><circle cx="685.4" cy="267.3" r="10" fill="#E61E2B"/><circle cx="730.4" cy="234.5" r="10" fill="#E61E2B"/><circle cx="775.3" cy="201.8" r="10" fill="#E61E2B"/><circle cx="626.2" cy="327.0" r="10" fill="#E61E2B"/><circle cx="671.1" cy="294.3" r="10" fill="#E61E2B"/><circle cx="716.1" cy="261.7" r="10" fill="#E61E2B"/><circle cx="809.9" cy="201.9" r="10" fill="#E61E2B"/><circle cx="764.9" cy="234.5" r="10" fill="#E61E2B"/><circle cx="795.1" cy="229.5" r="10" fill="#E61E2B"/><circle cx="656.6" cy="322.2" r="10" fill="#E61E2B"/><circle cx="750.0" cy="262.2" r="10" fill="#E61E2B"/><circle cx="705.0" cy="294.8" r="10" fill="#E61E2B"/><circle cx="611.5" cy="355.0" r="10" fill="#E61E2B"/><circle cx="828.2" cy="230.2" r="10" fill="#E61E2B"/><circle cx="734.8" cy="290.6" r="10" fill="#E61E2B"/><circle cx="782.9" cy="262.8" r="10" fill="#E61E2B"/><circle cx="689.5" cy="323.3" r="10" fill="#E61E2B"/><circle cx="812.5" cy="258.8" r="10" fill="#E61E2B"/><circle cx="767.0" cy="291.6" r="10" fill="#E61E2B"/><circle cx="644.0" cy="356.1" r="10" fill="#E61E2B"/><circle cx="844.3" cy="259.8" r="10" fill="#E61E2B"/><circle cx="721.3" cy="324.4" r="10" fill="#E61E2B"/><circle cx="798.4" cy="292.5" r="10" fill="#E61E2B"/><circle cx="673.4" cy="353.0" r="10" fill="#E61E2B"/><circle cx="750.5" cy="321.2" r="10" fill="#E61E2B"/><circle cx="827.5" cy="289.4" r="10" fill="#E61E2B"/><circle cx="858.1" cy="290.5" r="10" fill="#E61E2B"/><circle cx="781.1" cy="322.4" r="10" fill="#E61E2B"/><circle cx="704.1" cy="354.4" r="10" fill="#E61E2B"/><circle cx="627.2" cy="386.4" r="10" fill="#E61E2B"/><circle cx="811.3" cy="323.5" r="10" fill="#E61E2B"/><circle cx="734.2" cy="355.5" r="10" fill="#E61E2B"/><circle cx="839.9" cy="321.2" r="10" fill="#E61E2B"/><circle cx="657.1" cy="387.7" r="10" fill="#E61E2B"/><circle cx="762.8" cy="353.4" r="10" fill="#E61E2B"/><circle cx="869.5" cy="322.2" r="10" fill="#E61E2B"/><circle cx="685.6" cy="385.8" r="10" fill="#E61E2B"/><circle cx="792.2" cy="354.5" r="10" fill="#E61E2B"/><circle cx="821.3" cy="355.5" r="10" fill="#E61E2B"/><circle cx="714.7" cy="387.0" r="10" fill="#E61E2B"/><circle cx="849.6" cy="353.8" r="10" fill="#E61E2B"/><circle cx="878.4" cy="354.7" r="10" fill="#E61E2B"/><circle cx="743.6" cy="388.0" r="10" fill="#E61E2B"/><circle cx="771.7" cy="386.6" r="10" fill="#E61E2B"/><circle cx="800.2" cy="387.5" r="10" fill="#E61E2B"/><circle cx="636.8" cy="420.1" r="10" fill="#E61E2B"/><circle cx="828.6" cy="388.2" r="10" fill="#E61E2B"/><circle cx="856.6" cy="387.2" r="10" fill="#E61E2B"/><circle cx="665.1" cy="420.9" r="10" fill="#E61E2B"/><circle cx="884.8" cy="387.8" r="10" fill="#E61E2B"/><circle cx="693.1" cy="420.1" r="10" fill="#E61E2B"/><circle cx="721.2" cy="420.7" r="10" fill="#E61E2B"/><circle cx="749.2" cy="421.3" r="10" fill="#E61E2B"/><circle cx="777.1" cy="420.6" r="10" fill="#E61E2B"/><circle cx="805.1" cy="421.1" r="10" fill="#E61E2B"/><circle cx="833.0" cy="421.5" r="10" fill="#E61E2B"/><circle cx="860.8" cy="421.0" r="10" fill="#E61E2B"/><circle cx="888.7" cy="421.3" r="10" fill="#E61E2B"/><circle cx="640.0" cy="455.0" r="10" fill="#E61E2B"/><circle cx="667.8" cy="455.0" r="10" fill="#E61E2B"/><circle cx="695.6" cy="455.0" r="10" fill="#E61E2B"/><circle cx="723.3" cy="455.0" r="10" fill="#E61E2B"/><circle cx="751.1" cy="455.0" r="10" fill="#E61E2B"/><circle cx="778.9" cy="455.0" r="10" fill="#E61E2B"/><circle cx="806.7" cy="455.0" r="10" fill="#E61E2B"/><circle cx="834.4" cy="455.0" r="10" fill="#E61E2B"/><circle cx="862.2" cy="455.0" r="10" fill="#E61E2B"/><circle cx="890.0" cy="455.0" r="9" fill="none" stroke="#9AA3B5" stroke-width="2"/></svg><p class="hn">299석</p><p class="hs">정수 300 · 공석 1</p></div><div class="plist"><div class="pi"><span class="sw" style="background:#1F4FD1"></span><p>더불어민주당</p><p class="pn">161</p></div><div class="pi"><span class="sw" style="background:#E61E2B"></span><p>국민의힘</p><p class="pn">109</p></div><div class="pi"><span class="sw" style="background:#2AA7DF"></span><p>조국혁신당</p><p class="pn">12</p></div><div class="pi"><span class="sw" style="background:#9AA3B5"></span><p>무소속</p><p class="pn">8</p></div><div class="pi"><span class="sw" style="background:#8B1E3F"></span><p>진보당</p><p class="pn">4</p></div><div class="pi"><span class="sw" style="background:#FF7A00"></span><p>개혁신당</p><p class="pn">3</p></div><div class="pi"><span class="sw" style="background:#10B3A3"></span><p>기본소득당</p><p class="pn">1</p></div><div class="pi"><span class="sw" style="background:#F2B705"></span><p>사회민주당</p><p class="pn">1</p></div></div></div>
+
+</section>
+</div><p class="no">4 / 23</p></div><div class="wrap"><div class="scale"><section id="basics" lang="ko" data-transition="fade">
+<div class="hd"><p class="ey">1. 국회란 무엇인가</p><h2>숫자로 보는 국회</h2></div><div class="grid4 fill r1"><div class="card"><p class="num">300석</p><p>지역구 254 + 비례대표 46. 단원제</p></div><div class="card"><p class="num">4년</p><p>22대 임기 2024.5.30.~2028.5.29.</p></div><div class="card"><p class="num">2년</p><p>의장·부의장 임기. 전반기·후반기로 나눠 선출</p></div><div class="card"><p class="num">20석</p><p>교섭단체 요건. 원내대표가 일정을 협의</p></div></div><div class="grid2 fill r1 big"><div class="card"><h3>후반기 의장단 (2026.6.5. 선출)</h3><p>의장 <b>조정식</b> · 부의장 <b>남인순</b>(더불어민주당), <b>박덕흠</b>(국민의힘). 의장은 재임 중 당적을 가질 수 없어 무소속입니다.</p></div><div class="card"><h3>회기</h3><p>정기회는 매년 9월 1일부터 100일 이내, 임시회는 30일 이내. 국정감사와 예산 심사는 주로 정기회에 합니다.</p></div></div>
+
+</section>
+</div><p class="no">5 / 23</p></div><div class="wrap"><div class="scale"><section id="structure" lang="ko" data-transition="fade">
+<div class="hd"><p class="ey">2. 국회 구성</p><h2>본회의가 최종 결정하고, 심사는 위원회가 합니다</h2><p class="lead">의원은 상임위원회에 소속되어 활동하고, 안건은 위원회 심사를 거쳐 본회의로 갑니다. 이를 ‘위원회 중심주의’라고 합니다.</p></div><div class="org fill"><div class="orow"><div class="ob dkb"><h3>국회의장</h3><p>국회 대표, 안건 회부</p></div><div class="ob dkb"><h3>본회의</h3><p>재적 의원 전원, 최종 의결</p></div><div class="ob"><h3>교섭단체</h3><p>20석 이상 정당, 일정 협의</p></div></div><p class="oarr">▼ 안건을 미리 심사</p><div class="orow"><div class="ob acb"><h3>상임위원회 17개</h3><p>분야별 상설, 부처를 나눠 맡음</p></div><div class="ob"><h3>예산결산특별위원회</h3><p>상설특위 50명, 예산·결산 종합 심사</p></div><div class="ob"><h3>특별위원회</h3><p>인사청문·국정조사 등 필요할 때 구성</p></div></div><p class="oarr">▼ 지원</p><div class="orow"><div class="ob wide"><p>국회사무처 · 국회도서관 · 국회예산정책처 · 국회입법조사처 · 국회기록원 · 위원회 전문위원(검토보고서 작성)</p></div></div></div>
+
+</section>
+</div><p class="no">6 / 23</p></div><div class="wrap"><div class="scale"><section id="committees" lang="ko" data-transition="fade">
+<div class="hd"><p class="ey">2. 국회 구성</p><h2>상임위원회 17개 + 예산결산특별위원회</h2></div><div class="cmg fill r3"><div class="cmc"><p class="cms">운영위</p><p class="cmw"><span style="color:#1F4FD1">●</span> 한병도</p><p class="cmn">28명 · 법률 15</p></div><div class="cmc"><p class="cms">법사위</p><p class="cmw"><span style="color:#1F4FD1">●</span> 서영교</p><p class="cmn">18명 · 법률 172</p></div><div class="cmc"><p class="cms">정무위</p><p class="cmw"><span style="color:#1F4FD1">●</span> 유동수</p><p class="cmn">24명 · 법률 94</p></div><div class="cmc"><p class="cms">재경위</p><p class="cmw"><span style="color:#1F4FD1">●</span> 조승래</p><p class="cmn">26명 · 법률 76</p></div><div class="cmc"><p class="cms">교육위</p><p class="cmw"><span style="color:#E61E2B">●</span> 김희정</p><p class="cmn">16명 · 법률 83</p></div><div class="cmc"><p class="cms">과방위</p><p class="cmw"><span style="color:#1F4FD1">●</span> 송기헌</p><p class="cmn">20명 · 법률 95</p></div><div class="cmc"><p class="cms">외통위</p><p class="cmw"><span style="color:#E61E2B">●</span> 송석준</p><p class="cmn">21명 · 법률 40</p></div><div class="cmc"><p class="cms">국방위</p><p class="cmw"><span style="color:#1F4FD1">●</span> 진성준</p><p class="cmn">17명 · 법률 75</p></div><div class="cmc"><p class="cms">행안위</p><p class="cmw"><span style="color:#1F4FD1">●</span> 김영진</p><p class="cmn">22명 · 법률 191</p></div><div class="cmc"><p class="cms">문체위</p><p class="cmw"><span style="color:#1F4FD1">●</span> 이재정</p><p class="cmn">16명 · 법률 91</p></div><div class="cmc"><p class="cms">농해수위</p><p class="cmw"><span style="color:#1F4FD1">●</span> 서삼석</p><p class="cmn">19명 · 법률 237</p></div><div class="cmc"><p class="cms">산자위</p><p class="cmw"><span style="color:#E61E2B">●</span> 김성원</p><p class="cmn">24명 · 법률 125</p></div><div class="cmc"><p class="cms">복지위</p><p class="cmw"><span style="color:#E61E2B">●</span> 이만희</p><p class="cmn">24명 · 법률 136</p></div><div class="cmc"><p class="cms">환노위</p><p class="cmw"><span style="color:#1F4FD1">●</span> 김정호</p><p class="cmn">26명 · 법률 164</p></div><div class="cmc"><p class="cms">국토위</p><p class="cmw"><span style="color:#E61E2B">●</span> 유의동</p><p class="cmn">30명 · 법률 129</p></div><div class="cmc"><p class="cms">정보위</p><p class="cmw"><span style="color:#E61E2B">●</span> 이양수</p><p class="cmn">12명 · 법률 3</p></div><div class="cmc"><p class="cms">성평등위</p><p class="cmw"><span style="color:#E61E2B">●</span> 김정재</p><p class="cmn">17명 · 법률 26</p></div><div class="cmc spc"><p class="cms">예결위</p><p class="cmw"><span style="color:#1F4FD1">●</span> 이광재</p><p class="cmn">50명 · 예산·결산</p></div></div><p class="sm">● 위원장 소속 정당 색(파랑 더불어민주당, 빨강 국민의힘) · 정원 · 소관 법률 수</p>
+
+</section>
+</div><p class="no">7 / 23</p></div><div class="wrap"><div class="scale"><section id="load" lang="ko" data-transition="fade">
+<div class="hd"><p class="ey">2. 국회 구성</p><h2>법안이 가장 많이 몰리는 곳은 행안위·재경위·환노위</h2></div><div class="bars2"><div class="br"><p>행안위</p><div class="bt"><div class="bb ba" style="width:100.0%"></div></div><p class="bv">2,942</p></div><div class="br"><p>재경위</p><div class="bt"><div class="bb ba" style="width:72.9%"></div></div><p class="bv">2,144</p></div><div class="br"><p>환노위</p><div class="bt"><div class="bb ba" style="width:72.1%"></div></div><p class="bv">2,120</p></div><div class="br"><p>법사위</p><div class="bt"><div class="bb" style="width:71.7%"></div></div><p class="bv">2,108</p></div><div class="br"><p>복지위</p><div class="bt"><div class="bb" style="width:67.2%"></div></div><p class="bv">1,977</p></div><div class="br"><p>국토위</p><div class="bt"><div class="bb" style="width:63.1%"></div></div><p class="bv">1,857</p></div><div class="br"><p>정무위</p><div class="bt"><div class="bb" style="width:58.1%"></div></div><p class="bv">1,709</p></div><div class="br"><p>농해수위</p><div class="bt"><div class="bb" style="width:47.4%"></div></div><p class="bv">1,395</p></div><div class="br"><p>산자위</p><div class="bt"><div class="bb" style="width:37.3%"></div></div><p class="bv">1,098</p></div><div class="br"><p>교육위</p><div class="bt"><div class="bb" style="width:34.0%"></div></div><p class="bv">1,000</p></div><div class="br"><p>과방위</p><div class="bt"><div class="bb" style="width:30.4%"></div></div><p class="bv">895</p></div><div class="br"><p>문체위</p><div class="bt"><div class="bb" style="width:28.0%"></div></div><p class="bv">824</p></div><div class="br"><p>국방위</p><div class="bt"><div class="bb" style="width:20.3%"></div></div><p class="bv">597</p></div><div class="br"><p>운영위</p><div class="bt"><div class="bb" style="width:16.3%"></div></div><p class="bv">479</p></div><div class="br"><p>성평등위</p><div class="bt"><div class="bb" style="width:11.1%"></div></div><p class="bv">326</p></div><div class="br"><p>외통위</p><div class="bt"><div class="bb" style="width:8.5%"></div></div><p class="bv">249</p></div><div class="br"><p>정보위</p><div class="bt"><div class="bb" style="width:0.7%"></div></div><p class="bv">22</p></div></div><p class="sm">22대 국회 의원 발의 법률안 위원회별 건수 (2024.5.30.~2026.12.17.)</p>
+
+</section>
+</div><p class="no">8 / 23</p></div><div class="wrap"><div class="scale"><section id="ministries" lang="ko" data-transition="fade">
+<div class="hd"><p class="ey">3. 소관기관과 소관 법률</p><h2>위원회마다 맡는 부처가 정해져 있습니다</h2></div><div class="grid2 tight fill"><table class="mt"><tr><th style="width:17%">위원회</th><th>주요 소관 부처·기관</th><th style="width:15%;text-align:right">법률</th></tr><tr><td><b>운영위</b></td><td>국회사무처 등 국회기관, 대통령비서실, 국가안보실, 대통령경호처, 국가인권위원회</td><td style="text-align:right">15</td></tr><tr><td><b>법사위</b></td><td>법무부, 법제처, 감사원, 공수처, 헌법재판소, 대법원, 군사법원</td><td style="text-align:right">172</td></tr><tr><td><b>정무위</b></td><td>국무조정실, 금융위원회, 공정거래위원회, 국가보훈부, 국민권익위원회, 개인정보보호위원회</td><td style="text-align:right">94</td></tr><tr><td><b>재경위</b></td><td>재정경제부, 기획예산처, 국세청, 관세청, 조달청, 국가데이터처, 한국은행</td><td style="text-align:right">76</td></tr><tr><td><b>교육위</b></td><td>교육부, 국가교육위원회</td><td style="text-align:right">83</td></tr><tr><td><b>과방위</b></td><td>과학기술정보통신부, 방송미디어통신위원회, 원자력안전위원회, 우주항공청</td><td style="text-align:right">95</td></tr><tr><td><b>외통위</b></td><td>외교부, 통일부, 재외동포청</td><td style="text-align:right">40</td></tr><tr><td><b>국방위</b></td><td>국방부, 병무청, 방위사업청</td><td style="text-align:right">75</td></tr><tr><td><b>행안위</b></td><td>행정안전부, 인사혁신처, 경찰청, 소방청, 중앙선거관리위원회</td><td style="text-align:right">191</td></tr></table><table class="mt"><tr><th style="width:17%">위원회</th><th>주요 소관 부처·기관</th><th style="width:15%;text-align:right">법률</th></tr><tr><td><b>문체위</b></td><td>문화체육관광부, 국가유산청</td><td style="text-align:right">91</td></tr><tr><td><b>농해수위</b></td><td>농림축산식품부, 해양수산부, 농촌진흥청, 산림청, 해양경찰청</td><td style="text-align:right">237</td></tr><tr><td><b>산자위</b></td><td>산업통상부, 중소벤처기업부, 지식재산처</td><td style="text-align:right">125</td></tr><tr><td><b>복지위</b></td><td>보건복지부, 식품의약품안전처, 질병관리청</td><td style="text-align:right">136</td></tr><tr><td><b>환노위</b></td><td>기후에너지환경부, 고용노동부, 기상청</td><td style="text-align:right">164</td></tr><tr><td><b>국토위</b></td><td>국토교통부, 행정중심복합도시건설청, 새만금개발청</td><td style="text-align:right">129</td></tr><tr><td><b>정보위</b></td><td>국가정보원</td><td style="text-align:right">3</td></tr><tr><td><b>성평등위</b></td><td>성평등가족부</td><td style="text-align:right">26</td></tr></table></div>
+
+</section>
+</div><p class="no">9 / 23</p></div><div class="wrap"><div class="scale"><section id="insurance" lang="ko" data-transition="fade">
+<div class="hd"><p class="ey">3. 소관기관과 소관 법률</p><h2>보험과 닿는 법률은 8개 위원회에 흩어져 있습니다</h2></div><div class="grid4 fill r2"><div class="card ins"><h3>정무위</h3><p>보험업법 · 보험사기방지 특별법 · 화재로 인한 재해보상과 보험가입에 관한 법률</p></div><div class="card ins"><h3>국토위</h3><p>자동차손해배상 보장법</p></div><div class="card ins"><h3>복지위</h3><p>국민건강보험법 · 노인장기요양보험법</p></div><div class="card ins"><h3>환노위</h3><p>고용보험법 · 산업재해보상보험법 · 보험료징수법</p></div><div class="card ins"><h3>행안위</h3><p>풍수해·지진재해보험법</p></div><div class="card ins"><h3>농해수위</h3><p>농어업재해보험법 · 농어업인 안전보험법 · 어선원 재해보상보험법</p></div><div class="card ins"><h3>과방위</h3><p>우체국예금·보험에 관한 법률</p></div><div class="card ins"><h3>법사위</h3><p>상법(보험편) · 제조물 책임법</p></div></div>
+
+</section>
+</div><p class="no">10 / 23</p></div><div class="wrap"><div class="scale"><section id="explore" lang="ko" data-transition="fade">
+<div class="hd"><p class="ey">3. 소관기관과 소관 법률</p><h2>위원회를 골라 소관기관·소위·법률을 함께 봅니다</h2></div><div data-x="https://claude.ai/artifact/4eqa7foSYbbLVAPoAhHGNZ#committees" class="live"><h3><a href="https://claude.ai/artifact/4eqa7foSYbbLVAPoAhHGNZ">국회와 입법 과정 — 위원회 탐색 페이지</a></h3><p>위원회를 고르면 위원장·간사, 소관기관, 소위원회 구성, 부문별 소관 법률(1,752건)이 나옵니다. 법률명 검색도 됩니다.</p></div>
+
+</section>
+</div><p class="no">11 / 23</p></div><div class="wrap"><div class="scale"><section id="subwhat" lang="ko" data-transition="fade">
+<div class="hd"><p class="ey">4. 소위원회</p><h2>법률안의 실제 심사는 소위원회에서 한 줄씩 합니다</h2></div><div class="grid2 fill"><div class="col"><p class="body">상임위 위원이 20명 안팎이라 모든 법률안을 전체회의에서 조문까지 따지기 어렵습니다. 그래서 위원 몇 명으로 소위원회를 만들어 나눠 심사합니다.</p><p class="body">소위원회는 정부·전문위원과 함께 조문을 하나씩 검토(<b>축조심사</b>)하고, 비슷한 법안을 합쳐 <b>위원회 대안</b>을 만듭니다. 관행적으로 여야 합의를 중시해, 합의가 안 된 법안은 소위에 머뭅니다.</p></div><div class="col"><div class="card acc2"><h3>법안심사소위원회</h3><p>법률안 심사의 핵심. 법안이 많은 위원회는 둘을 둡니다.</p></div><div class="card"><h3>예산결산(기금)심사소위원회</h3><p>소관 부처 예산안·결산을 예비심사합니다.</p></div><div class="card"><h3>청원심사소위원회</h3><p>위원회에 회부된 청원을 심사합니다.</p></div></div></div>
+
+</section>
+</div><p class="no">12 / 23</p></div><div class="wrap"><div class="scale"><section id="subsplit" lang="ko" data-transition="fade">
+<div class="hd"><p class="ey">4. 소위원회</p><h2>1소위·2소위는 위원회마다 나누는 방식이 다릅니다</h2></div><div class="grid3 fill r1 big"><div class="card"><h3>번호로 나눔</h3><p class="big2">법사위 · 정무위<br>행안위 · 복지위</p><p>법안심사 제1소위 / 제2소위. 어느 부처 법안을 어느 소위가 맡을지는 위원회가 정합니다.</p></div><div class="card"><h3>분야로 나눔</h3><p class="big2">7개 위원회</p><p>재경위 경제재정 / 조세 · 과방위 과학기술 / 정보통신방송 · 문체위 문화예술 / 체육관광 · 농해수위 농림축산식품 / 해양수산 · 산자위 산업통상자원 / 중소벤처 · 환노위 기후에너지환경 / 고용노동 · 국토위 국토 / 교통</p></div><div class="card"><h3>하나만 둠</h3><p class="big2">교육위 · 외통위 · 국방위<br>정보위 · 성평등위</p><p>법안심사소위 하나가 소관 법률 전체를 맡습니다. 운영위는 국회운영개선소위를 둡니다.</p></div></div><p class="sm">법사위는 자기 소관 법률 외에 다른 상임위를 통과한 모든 법률안의 체계·자구 심사도 맡습니다.</p>
+
+</section>
+</div><p class="no">13 / 23</p></div><div class="wrap"><div class="scale"><section id="subtable" class="subt" lang="ko" data-transition="fade">
+<div class="hd"><p class="ey">4. 소위원회</p><h2>위원회별 법안 심사 소위 현황</h2></div><div class="grid2 tight fill"><table class="mt"><tr><th style="width:20%">위원회</th><th>법안 심사 소위 (인원 · 소위원장)</th></tr><tr><td><b>운영위</b></td><td>국회운영개선소위 9명 · 천준호</td></tr><tr><td><b>법사위</b></td><td>법안심사제1소위 9명 · 김의겸<br>법안심사제2소위 11명 · 박형수</td></tr><tr><td><b>정무위</b></td><td>법안심사제1소위 14명 · 박상혁<br>법안심사제2소위 11명 · 서일준</td></tr><tr><td><b>재경위</b></td><td>경제재정소위 9명 · 배준영<br>조세소위 11명 · 오기형</td></tr><tr><td><b>교육위</b></td><td>법안심사소위 7명 · 고민정</td></tr><tr><td><b>과방위</b></td><td>과학기술원자력우주항공법안심사소위 8명 · 최형두<br>정보통신방송미디어법안심사소위 10명 · 김남국</td></tr><tr><td><b>외통위</b></td><td>법안심사소위 8명 · 김대식</td></tr><tr><td><b>국방위</b></td><td>법률안심사소위 7명 · 임종득</td></tr><tr><td><b>행안위</b></td><td>법안심사제1소위 9명 · 이해식<br>법안심사제2소위 9명 · 강명구</td></tr></table><table class="mt"><tr><th style="width:20%">위원회</th><th>법안 심사 소위 (인원 · 소위원장)</th></tr><tr><td><b>문체위</b></td><td>문화예술법안심사소위 9명 · 이정문<br>체육관광법안심사소위 7명 · 조은희</td></tr><tr><td><b>농해수위</b></td><td>농림축산식품법안심사소위 11명 · 윤준병<br>해양수산법안심사소위 7명 · 김선교</td></tr><tr><td><b>산자위</b></td><td>산업통상자원소위 12명 · 구자근<br>중소벤처기업지식재산소위 10명 · 장철민</td></tr><tr><td><b>복지위</b></td><td>법안심사제1소위 13명 · 서영석<br>법안심사제2소위 12명 · 백종헌</td></tr><tr><td><b>환노위</b></td><td>기후에너지환경법안심사소위 16명 · 최기상<br>고용노동법안심사소위 10명 · 김형동</td></tr><tr><td><b>국토위</b></td><td>국토법안심사소위 13명 · 복기왕<br>교통법안심사소위 12명 · 정동만</td></tr><tr><td><b>정보위</b></td><td>법안심사소위 5명 · 윤건영</td></tr><tr><td><b>성평등위</b></td><td>법안심사소위 8명 · 이수진</td></tr></table></div><p class="sm">예산결산·청원심사 소위는 모든 위원회에 있어 표에서 뺐습니다. 2026.12.18. 위원회 홈페이지 기준.</p>
+
+</section>
+</div><p class="no">14 / 23</p></div><div class="wrap"><div class="scale"><section id="steps" lang="ko" data-transition="fade">
+<div class="hd"><p class="ey">5. 국회 입법 과정</p><h2>발의에서 시행까지 일곱 단계를 거칩니다</h2></div><div class="steps fill"><div class="st"><p class="sn">1</p><h3>발의·제출</h3><p>의원 10명 이상 찬성, 또는 정부 제출</p></div><div class="st"><p class="sn">2</p><h3>회부</h3><p>의장이 소관 상임위로 보내고 입법예고</p></div><div class="st key"><p class="sn">3</p><h3>상임위 심사</h3><p>검토보고 → 대체토론 → 소위 → 의결</p></div><div class="st"><p class="sn">4</p><h3>법사위</h3><p>체계·자구 심사</p></div><div class="st key"><p class="sn">5</p><h3>본회의</h3><p>재적 과반 출석, 출석 과반 찬성</p></div><div class="st"><p class="sn">6</p><h3>이송·공포</h3><p>대통령 15일 안에 공포 또는 재의요구</p></div><div class="st"><p class="sn">7</p><h3>시행</h3><p>따로 없으면 공포 후 20일</p></div></div><p class="call">가장 오래 걸리고 가장 많이 멈추는 곳은 <b>3단계 상임위 심사</b>, 그중에서도 소위원회입니다.</p>
+
+</section>
+</div><p class="no">15 / 23</p></div><div class="wrap"><div class="scale"><section id="cmtdetail" lang="ko" data-transition="fade">
+<div class="hd"><p class="ey">5. 국회 입법 과정</p><h2>상임위 심사는 여섯 장면으로 진행됩니다</h2></div><div class="flow"><div class="fb"><h3>상정</h3><p>숙려기간이 지나면 안건으로 올림</p></div><p class="fa">→</p><div class="fb"><h3>제안설명</h3><p>발의 의원이나 장관이 취지 설명</p></div><p class="fa">→</p><div class="fb"><h3>검토보고</h3><p>전문위원이 쟁점·문제점 보고</p></div><p class="fa">→</p><div class="fb"><h3>대체토론</h3><p>위원들이 전반적인 질의·토론</p></div><p class="fa">→</p><div class="fb key"><h3>소위 심사</h3><p>조문별 축조심사, 대안 마련</p></div><p class="fa">→</p><div class="fb"><h3>전체회의 의결</h3><p>소위 결과를 보고받아 의결</p></div></div><div class="grid3 fill r1 big"><div class="card"><h3>숙려기간</h3><p>회부 후 바로 상정하지 않습니다. 일부개정안 15일, 제정·전부개정안 20일, 법사위 체계·자구 심사 5일.</p></div><div class="card"><h3>공청회·청문회</h3><p>제정법률안과 전부개정법률안은 원칙적으로 공청회나 청문회를 엽니다.</p></div><div class="card"><h3>검토보고서</h3><p>전문위원 검토보고서는 위원들이 법안을 판단하는 기본 자료입니다. 업계 의견이 반영되기 좋은 단계입니다.</p></div></div>
+
+</section>
+</div><p class="no">16 / 23</p></div><div class="wrap"><div class="scale"><section id="routes" lang="ko" data-transition="fade">
+<div class="hd"><p class="ey">5. 국회 입법 과정</p><h2>알아 둘 네 가지 예외와 변형</h2></div><div class="grid2 fill r2 big"><div class="card"><h3>위원회 대안</h3><p>같은 법을 고치려는 법안 여러 개를 하나로 합친 ‘위원장 대안’. 원래 법안은 ‘대안반영폐기’되지만 내용은 반영됩니다.</p></div><div class="card"><h3>신속처리(패스트트랙)</h3><p>재적 3/5 찬성으로 지정. 상임위 180일 → 법사위 90일 → 본회의 부의 후 60일 안에 상정, 최장 330일.</p></div><div class="card"><h3>재의요구(거부권)</h3><p>대통령이 15일 안에 돌려보내면, 재적 과반 출석·출석 2/3 찬성으로 다시 의결해야 법률로 확정됩니다.</p></div><div class="card"><h3>임기만료 폐기</h3><p>회기가 끝나도 법안은 이어지지만, 의원 임기가 끝나면 모두 폐기됩니다. 22대 계류 법안은 2028년 5월 29일 폐기.</p></div></div>
+
+</section>
+</div><p class="no">17 / 23</p></div><div class="wrap"><div class="scale"><section id="result" class="result" lang="ko" data-transition="fade">
+<div class="hd"><p class="ey">5. 국회 입법 과정</p><h2>의원 발의 법률안 100건 중 그대로·수정 가결은 3건입니다</h2><p class="lead">대안에 반영된 21%까지 합치면 내용이 법에 반영된 비율은 약 25%, 나머지 74%는 아직 계류 중입니다.</p></div><div class="bars fill rb"><div class="br wide"><p>아직 심사 중(계류)</p><div class="bt"><div class="bb" style="width:100.0%"></div></div><p class="bv">15,716 (74.4%)</p></div><div class="br wide"><p>대안에 반영되고 폐기</p><div class="bt"><div class="bb" style="width:28.5%"></div></div><p class="bv">4,477 (21.2%)</p></div><div class="br wide"><p>수정해서 가결</p><div class="bt"><div class="bb ba" style="width:3.3%"></div></div><p class="bv">521 (2.5%)</p></div><div class="br wide"><p>원안 그대로 가결</p><div class="bt"><div class="bb ba" style="width:1.2%"></div></div><p class="bv">195 (0.9%)</p></div><div class="br wide"><p>발의자가 철회</p><div class="bt"><div class="bb" style="width:1.1%"></div></div><p class="bv">167 (0.8%)</p></div><div class="br wide"><p>기타(수정안 반영 등)</p><div class="bt"><div class="bb" style="width:0.4%"></div></div><p class="bv">44 (0.2%)</p></div></div><p class="sm">22대 국회 의원 발의 법률안 21,120건, 2024.5.30.~2026.12.17. 접수분 처리 결과 (국회 의안정보)</p>
+
+</section>
+</div><p class="no">18 / 23</p></div><div class="wrap"><div class="scale"><section id="govsteps" lang="ko" data-transition="fade">
+<div class="hd"><p class="ey">6. 정부입법과 비교</p><h2>정부 법률안은 국회에 오기 전에 아홉 단계를 먼저 거칩니다</h2></div><div class="gsteps fill"><div class="gs"><p class="sn">1</p><h3>입법계획</h3><p>법제처가 부처 계획을 모아 연초 수립</p></div><div class="gs"><p class="sn">2</p><h3>법률안 마련</h3><p>소관 부처가 초안 작성</p></div><div class="gs"><p class="sn">3</p><h3>관계부처 협의</h3><p>다른 부처와 의견 조정</p></div><div class="gs"><p class="sn">4</p><h3>당정협의</h3><p>정부와 여당이 협의</p></div><div class="gs key"><p class="sn">5</p><h3>입법예고</h3><p>부처가 40일 이상 공고, 의견 수렴</p></div><div class="gs"><p class="sn">6</p><h3>규제심사</h3><p>규제개혁위원회가 신설·강화 규제 심사</p></div><div class="gs"><p class="sn">7</p><h3>법제처 심사</h3><p>다른 법과의 관계, 조문 다듬기</p></div><div class="gs"><p class="sn">8</p><h3>차관·국무회의</h3><p>차관회의를 거쳐 국무회의 심의</p></div><div class="gs"><p class="sn">9</p><h3>대통령 재가</h3><p>대통령 서명 후 국회 제출</p></div><div class="gs last"><p class="sn">10</p><h3>국회 심사</h3><p>회부부터는 의원 발의와 같은 절차</p></div></div><p class="call">정부 안에서만 보통 몇 달이 걸립니다. 업계가 의견을 낼 수 있는 첫 공식 창구는 <b>5단계 입법예고(40일 이상)</b>입니다.</p>
+
+</section>
+</div><p class="no">19 / 23</p></div><div class="wrap"><div class="scale"><section id="compare" lang="ko" data-transition="fade">
+<div class="hd"><p class="ey">6. 정부입법과 비교</p><h2>의원입법은 빠르고 많고, 정부입법은 느리지만 통과율이 높습니다</h2></div><table class="ct fill"><tr><th style="width:22%">구분</th><th style="width:39%">의원입법</th><th style="width:39%">정부입법</th></tr><tr><td><b>누가 내나</b></td><td>국회의원 10명 이상 찬성</td><td>소관 부처 → 국무회의 심의 → 대통령</td></tr><tr><td><b>국회 전 절차</b></td><td>없음. 발의하면 바로 접수</td><td>부처 협의 · 당정협의 · 법제처 심사</td></tr><tr><td><b>입법예고</b></td><td>국회 입법예고(회부 후)</td><td>부처 입법예고 40일 이상 + 국회 입법예고</td></tr><tr><td><b>규제 심사</b></td><td>받지 않음</td><td>규제개혁위원회 심사</td></tr><tr><td><b>걸리는 시간</b></td><td>짧음, 수일~수주</td><td>김, 국회 제출 전 보통 수개월</td></tr><tr><td><b>22대 건수</b></td><td>21,120건</td><td>511건</td></tr><tr><td><b>가결률</b></td><td>3.4% (대안 반영 포함 25%)</td><td>23.7% (대안 반영 포함 47%)</td></tr></table><p class="sm">22대 국회 법률안, 2024.5.30.~2026.12.17. 접수분 (국회 의안정보). 가결은 원안·수정 가결.</p>
+
+</section>
+</div><p class="no">20 / 23</p></div><div class="wrap"><div class="scale"><section id="passed" lang="ko" data-transition="fade">
+<div class="hd"><p class="ey">6. 정부입법과 비교</p><h2>본회의를 통과한 법률의 절반은 위원장 대안입니다</h2></div><div class="stack"><div style="flex:879;background:#E0115F"></div><div style="flex:747;background:#0B1F4B"></div><div style="flex:111;background:#2AA7DF"></div></div><div class="pls fill"><div class="pl"><span class="sw" style="background:#E0115F"></span><div><p class="num2">51%</p><p class="t">위원장 대안 879건</p></div></div><div class="pl"><span class="sw" style="background:#0B1F4B"></span><div><p class="num2">43%</p><p class="t">의원 발의안 747건</p></div></div><div class="pl"><span class="sw" style="background:#2AA7DF"></span><div><p class="num2">6%</p><p class="t">정부 제출안 111건</p></div></div></div><p class="body">여러 의원안과 정부안이 소위원회에서 하나로 합쳐져 위원장 이름으로 본회의에 올라갑니다. 개별 법안이 통과됐는지보다 <b>그 내용이 대안에 들어갔는지</b>가 중요한 이유입니다.</p><p class="sm">22대 국회 본회의 가결 법률안 1,737건, 제안자별 (2026.12.17.까지)</p>
+
+</section>
+</div><p class="no">21 / 23</p></div><div class="wrap"><div class="scale"><section id="voice" class="voice" lang="ko" data-transition="fade">
+<div class="hd"><p class="ey">6. 정부입법과 비교</p><h2>업계 의견을 낼 수 있는 시점</h2></div><div class="grid2 fill r1"><div class="card"><h3>정부입법 경로</h3><ol class="ol"><li>입법계획 단계: 부처 협의, 건의</li><li><b>입법예고 40일: 공식 의견서 제출</b></li><li>규제심사: 규제영향 의견</li><li>국회 제출 후: 아래 국회 경로와 같음</li></ol></div><div class="card"><h3>국회 경로 (의원입법 포함)</h3><ol class="ol"><li>국회 입법예고: 국회 입법예고 시스템 의견 등록</li><li><b>전문위원 검토보고 전: 쟁점 자료 전달</b></li><li>법안심사소위 심사 전: 대안 논의에 반영</li><li>법사위 체계·자구 심사</li></ol></div></div><p class="call">빠를수록 바꾸기 쉽습니다. 정부안은 <b>입법예고</b>, 의원안은 <b>검토보고서 작성 전</b>이 핵심 시점입니다.</p>
+
+</section>
+</div><p class="no">22 / 23</p></div><div class="wrap"><div class="scale"><section id="summary" class="dk" lang="ko" data-transition="fade">
+<div class="cv"><p class="ey">정리</p><h2 class="h2b">세 가지만 기억하세요</h2><div class="sumg"><div><p class="sn2">1</p><p class="st2">법은 <b>상임위 소위원회</b>에서 실질적으로 만들어집니다.</p></div><div><p class="sn2">2</p><p class="st2">통과 법률의 절반은 여러 안을 합친 <b>위원장 대안</b>입니다.</p></div><div><p class="sn2">3</p><p class="st2">정부안은 <b>입법예고</b>, 의원안은 <b>검토보고 전</b>이 의견을 낼 시점입니다.</p></div></div></div>
+
+</section>
+</div><p class="no">23 / 23</p></div>
+<script>
+function fit(){document.querySelectorAll('.scale').forEach(function(s){var w=s.clientWidth,k=w/1920;s.style.height=(1080*k)+'px';s.firstElementChild.style.transform='scale('+k+')';});}
+addEventListener('resize',fit);addEventListener('load',fit);fit();
+</script></body></html>
